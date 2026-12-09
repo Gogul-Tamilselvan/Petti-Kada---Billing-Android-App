@@ -6,8 +6,8 @@
 
 **Scan products. Ring up sales. Keep stock up to date.**
 
-[![Download APK](https://img.shields.io/badge/Download-APK-FF5A22?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Gogul-Tamilselvan/Petti-Kada---Billing-Android-App/releases/download/v1.1.3/Petti-Kada-v1.1.3.apk)
-[![Version 1.1.3](https://img.shields.io/badge/Version-1.1.3-191B20?style=for-the-badge)](https://github.com/Gogul-Tamilselvan/Petti-Kada---Billing-Android-App/releases/tag/v1.1.3)
+[![Download APK](https://img.shields.io/badge/Download-APK-FF5A22?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Gogul-Tamilselvan/Petti-Kada---Billing-Android-App/releases/download/v1.2.0/Petti-Kada-v1.2.0.apk)
+[![Version 1.2.0](https://img.shields.io/badge/Version-1.2.0-191B20?style=for-the-badge)](https://github.com/Gogul-Tamilselvan/Petti-Kada---Billing-Android-App/releases/tag/v1.2.0)
 
 </div>
 
@@ -32,19 +32,23 @@ Scan existing products or tap their photos to increase the quantity. Set your sh
 
 ### 📦 Inventory
 
-Add products, photos, and categories, track stock, and spot low-stock items. Use the scanner in **Inventory** to fill new product names from Open Food Facts when a match is available.
+Add products, photos, and categories, track stock, and spot low-stock items. Use the scanner in **Inventory** to edit a matching product or add a new one with Open Food Facts autofill when available.
 
 ### 👥 Customers and reports
 
-Save a customer name and phone at checkout. Search past bills, see who spent the most, and export Sales and Customers as separate CSV files.
+Save a customer name and phone at checkout. Tap a top customer to see their purchase history. Export Sales and Customers as separate CSV files.
 
 ---
 
 ## Install on Android
 
-1. [Download Petti Kada 1.1.3](https://github.com/Gogul-Tamilselvan/Petti-Kada---Billing-Android-App/releases/download/v1.1.3/Petti-Kada-v1.1.3.apk) on your phone.
+1. [Download Petti Kada 1.2.0](https://github.com/Gogul-Tamilselvan/Petti-Kada---Billing-Android-App/releases/download/v1.2.0/Petti-Kada-v1.2.0.apk) on your phone.
 2. Open the APK. If Android asks, allow installs from the app you used to open it.
 3. Open Petti Kada and add your first product in **Inventory**.
+
+## Backup and restore
+
+Use **Settings → Backup and restore** to save products, photos, stock, bills, and customer records to a file. Restoring a backup replaces the current shop data after confirmation.
 
 ## App updates
 
