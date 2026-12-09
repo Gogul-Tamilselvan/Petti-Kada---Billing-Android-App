@@ -9,8 +9,6 @@
 [![Download APK](https://img.shields.io/badge/Download-APK-FF5A22?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Gogul-Tamilselvan/Petti-Kada---Billing-Android-App/releases/download/v1.1.1/Petti-Kada-v1.1.1.apk)
 [![Version 1.1.1](https://img.shields.io/badge/Version-1.1.1-191B20?style=for-the-badge)](https://github.com/Gogul-Tamilselvan/Petti-Kada---Billing-Android-App/releases/tag/v1.1.1)
 
-Android 7.0 and later · 83 MB · Gogul Tamilselvan
-
 </div>
 
 ---
