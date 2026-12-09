@@ -1,0 +1,49 @@
+<div align="center">
+
+<img src="logo.webp" alt="Potti Kada shopping logo" width="148">
+
+# Petti Kada Billing
+
+**Scan products. Ring up sales. Keep stock up to date.**
+
+[![Download APK](https://img.shields.io/badge/Download-APK-FF5A22?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Gogul-Tamilselvan/Petti-Kada---Billing-Android-App/releases/download/v1.1.0/Petti-Kada-v1.1.0.apk)
+[![Version 1.1.0](https://img.shields.io/badge/Version-1.1.0-191B20?style=for-the-badge)](https://github.com/Gogul-Tamilselvan/Petti-Kada---Billing-Android-App/releases/tag/v1.1.0)
+
+Android 7.0 and later · 83 MB · Gogul Tamilselvan
+
+</div>
+
+---
+
+## A sale from scan to receipt
+
+```mermaid
+flowchart LR
+    A["SCAN OR TAP<br/>Add products"] --> B["CHECKOUT<br/>Cash or UPI QR"]
+    B --> C["SAVE BILL<br/>Stock updates"]
+    C --> D["RECEIPT<br/>Share or print"]
+    classDef accent fill:#FF5A22,color:#17181C,stroke:#B9390D,stroke-width:2px
+    classDef dark fill:#191B20,color:#FFFFFF,stroke:#FF5A22,stroke-width:2px
+    class A,C accent
+    class B,D dark
+```
+
+### 🛒 Billing and UPI
+
+Scan existing products or tap their photos to increase the quantity. Enter your receiving UPI ID in **Shop Settings** to generate a QR for the bill total. After checking your UPI app, confirm the payment in Petti Kada.
+
+### 📦 Inventory
+
+Add products, photos, and categories, track stock, and spot low-stock items. Use the scanner in **Inventory** to fill new product names from Open Food Facts when a match is available.
+
+### 👥 Customers and reports
+
+Save a customer name and phone at checkout. Search past bills, see who spent the most, and export Sales and Customers as separate CSV files.
+
+---
+
+## Install on Android
+
+1. [Download Petti Kada 1.1.0](https://github.com/Gogul-Tamilselvan/Petti-Kada---Billing-Android-App/releases/download/v1.1.0/Petti-Kada-v1.1.0.apk) on your phone.
+2. Open the APK. If Android asks, allow installs from the app you used to open it.
+3. Open Petti Kada and add your first product in **Inventory**.
