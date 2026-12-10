@@ -6,8 +6,8 @@
 
 **Scan products. Ring up sales. Keep stock up to date.**
 
-[![Download APK](https://img.shields.io/badge/Download-APK-FF5A22?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Gogul-Tamilselvan/Petti-Kada---Billing-Android-App/releases/download/v1.2.1/Petti-Kada-v1.2.1.apk)
-[![Version 1.2.1](https://img.shields.io/badge/Version-1.2.1-191B20?style=for-the-badge)](https://github.com/Gogul-Tamilselvan/Petti-Kada---Billing-Android-App/releases/tag/v1.2.1)
+[![Download APK](https://img.shields.io/badge/Download-APK-FF5A22?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Gogul-Tamilselvan/Petti-Kada---Billing-Android-App/releases/download/v1.2.2/Petti-Kada-v1.2.2.apk)
+[![Version 1.2.2](https://img.shields.io/badge/Version-1.2.2-191B20?style=for-the-badge)](https://github.com/Gogul-Tamilselvan/Petti-Kada---Billing-Android-App/releases/tag/v1.2.2)
 
 </div>
 
@@ -42,9 +42,9 @@ Save a customer name and phone at checkout. Tap a top customer to see their purc
 
 ## Install on Android
 
-1. [Download Petti Kada 1.2.1](https://github.com/Gogul-Tamilselvan/Petti-Kada---Billing-Android-App/releases/download/v1.2.1/Petti-Kada-v1.2.1.apk) on your phone.
+1. [Download Petti Kada 1.2.2](https://github.com/Gogul-Tamilselvan/Petti-Kada---Billing-Android-App/releases/download/v1.2.2/Petti-Kada-v1.2.2.apk) on your phone.
 2. Open the APK. If Android asks, allow installs from the app you used to open it.
-3. Open Petti Kada and add your first product in **Inventory**.
+3. Open Petti Kada and follow the **Getting started** tutorial. You can replay it from **Shop Settings**.
 
 ## Backup and restore
 
